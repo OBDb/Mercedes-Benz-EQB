@@ -71,12 +71,12 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "2002"}, "freq": 0.25, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
-    {"id": "EQB_LON_ACC",                        "path": "Orientation", "fmt": {"bix": 8,   "len": 16, "max": 1.63, "min": -1.63,                "div": 20000, "sign": true, "unit": "gravity" }, "name": "Longitudinal acceleration",      "suggestedMetric": "longitudinalAcceleration"},
-    {"id": "EQB_LAT_ACC",                        "path": "Orientation", "fmt": {"bix": 24,  "len": 16, "max": 511,  "min": -512,  "mul": 15.625, "div": 1000,  "sign": true, "unit": "gravity" }, "name": "Lateral acceleration"},
-    {"id": "EQB_YAW_RATE",                       "path": "Orientation", "fmt": {"bix": 48,  "len": 16, "max": 114,  "min": -114,  "mul": 34.97,  "div": 10000, "sign": true, "unit": "gravity" }, "name": "Yaw rate"},
-    {"id": "EQB_STEER_ANGLE",                    "path": "Control",     "fmt": {"bix": 72,  "len": 16, "max": 3276, "min": -3276, "mul": 1000,   "div": 10000, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"},
-    {"id": "EQB_MASTER_BREAK_CYLINDER_PRESSURE", "path": "Engine",      "fmt": {"bix": 96,  "len": 16, "max": 500,  "min": -500,  "mul": 153,    "div": 10000, "sign": true, "unit": "bars"    }, "name": "Master break cylinder pressure"},
-    {"id": "EQB_VACUUM_BREAK_PRESSURE",          "path": "Engine",      "fmt": {"bix": 144, "len": 16, "max": 65,                                "div": 1000,                "unit": "bars"    }, "name": "Vacuum break pressure"}
+    {"id": "EQB_LON_ACC",                        "path": "Orientation", "fmt": {            "len": 16, "max": 52.21, "min": -52.21,               "div": 627.6, "sign": true, "unit": "gravity" }, "name": "Longitudinal acceleration",      "suggestedMetric": "longitudinalAcceleration"},
+    {"id": "EQB_LAT_ACC",                        "path": "Orientation", "fmt": {"bix": 24,  "len": 16, "max": 52.21, "min": -52.21,               "div": 627.6, "sign": true, "unit": "gravity" }, "name": "Lateral acceleration"},
+    {"id": "EQB_YAW_RATE",                       "path": "Orientation", "fmt": {"bix": 48,  "len": 16, "max": 114,   "min": -114,   "mul": 34.97, "div": 10000, "sign": true, "unit": "degrees" }, "name": "Yaw rate"},
+    {"id": "EQB_STEER_ANGLE",                    "path": "Control",     "fmt": {"bix": 72,  "len": 16, "max": 3276,  "min": -3276,  "mul": 1000,  "div": 10000, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"},
+    {"id": "EQB_MASTER_BREAK_CYLINDER_PRESSURE", "path": "Engine",      "fmt": {"bix": 96,  "len": 16, "max": 500,   "min": -500,   "mul": 153,   "div": 10000, "sign": true, "unit": "bars"    }, "name": "Master break cylinder pressure"},
+    {"id": "EQB_VACUUM_BREAK_PRESSURE",          "path": "Engine",      "fmt": {"bix": 144, "len": 16, "max": 65,                                 "div": 1000,                "unit": "bars"    }, "name": "Vacuum break pressure"}
   ]},
 { "hdr": "7E5", "cmd": {"22": "2005"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
