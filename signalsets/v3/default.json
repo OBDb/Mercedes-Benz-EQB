@@ -100,7 +100,7 @@
   ]},
 { "hdr": "7E5", "cmd": {"22": "6075"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "EQB_HV_V", "path": "Battery", "fmt": { "len": 16, "max": 1638.375, "mul": 25, "div": 1000, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "EQB_HV_V", "path": "Battery", "fmt": { "len": 16, "max": 1638.375, "mul": 25, "div": 1000, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E5", "cmd": {"22": "6502"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
